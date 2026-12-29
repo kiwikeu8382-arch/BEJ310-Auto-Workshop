@@ -1,0 +1,16 @@
+target/
+.idea/
+*.iml
+.vscode/
+*.log
+.env
+.env.*
+!.env.example
+application-local.*
+*.pem
+*.key
+*.p12
+*.jks
+[Aa][Gg][Ee][Nn][Tt].[Mm][Dd]
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]
+.local/
