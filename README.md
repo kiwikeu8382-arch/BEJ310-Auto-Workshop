@@ -13,13 +13,14 @@ A service advisor assigns a car to a bay and a mechanic, records parts and labou
 3. Open one PR to `develop`. Record acceptance evidence and the PR URL on the card. For UI changes include the Stitch screen and revision. Use IDs instead of publishing private school links.
 4. Move the card through **Backlog → Ready → In Progress → Review → Done**. Only close it after checking the merged result. Release via PR from `develop` to `main`; tag the accepted submission `v1.0`.
 
-Planner and GitHub are reconciled manually. The requirement register tracks scope, not completion. Only active work gets a branch.
+Planner and GitHub are reconciled manually. The [requirement register](docs/requirements.md) tracks scope, not completion. Only active work gets a branch.
 
 ## AI assistance log
 
 | ID | Tool | Request |
 |---|---|---|
 | PM-01 | Hermes (Axel) | Organise the individual project, split the requirements and set up the branch and review workflow. |
+| PM-02 | Hermes (Axel) | Map Planner cards to individual branches and acceptance checks. |
 | UI-01 | Claude, Google Stitch | Outline the admin and owner screens, including allocation failures, warranty and completed states. |
 | DB-01 | Codex | Plan entity relationships, access boundaries, transactions and test cases against the brief. |
 
