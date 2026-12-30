@@ -21,6 +21,7 @@ Planner and GitHub are reconciled manually. The requirement register tracks scop
 |---|---|---|
 | PM-01 | Hermes (Axel) | Organise the individual project, split the requirements and set up the branch and review workflow. |
 | UI-01 | Claude, Google Stitch | Outline the admin and owner screens, including allocation failures, warranty and completed states. |
+| UI-01 | Hermes (Axel) | Build and exercise the [APEX V1 design prototype](docs/ui/Apex-v1.html) before implementation. Open the downloaded HTML locally. Demo roles and data are simulated; refresh resets changes. This is not the Spring Boot application. |
 | DB-01 | Codex | Plan entity relationships, access boundaries, transactions and test cases against the brief. |
 
 Update this log per requirement as work proceeds. Use fictional data only. Add verified setup instructions, database configuration and demo logins before release.
